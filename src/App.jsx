@@ -1,4 +1,4 @@
-import Battery from "./exercises/02-battery/Battery.jsx";
+import Battery from "../exercises/02-battery/Battery.jsx";
 
 function App() {
   return <Battery />;
